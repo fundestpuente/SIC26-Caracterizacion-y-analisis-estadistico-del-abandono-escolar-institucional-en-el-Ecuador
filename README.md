@@ -1,0 +1,1 @@
+# SIC26-Caracterizacion-y-analisis-estadistico-del-abandono-escolar-institucional-en-el-Ecuador.
