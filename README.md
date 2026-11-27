@@ -1,80 +1,75 @@
-# Titulo  
-Sub titulo
+# React + TypeScript + Vite
 
-Curso: Samsung Innovation Campus – Módulo de Python (Ecuador 2026)  
-Sección: EC...
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+Currently, two official plugins are available:
 
----
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 👥 Integrantes del Grupo
--
--
--
--
--
+## React Compiler
 
----
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 📝 Descripción del Proyecto
+## Expanding the ESLint configuration
 
+If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
----
+```js
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
 
-## ⚙️ Instrucciones de Instalación y Ejecución
+      // Remove tseslint.configs.recommended and replace with this
+      tseslint.configs.recommendedTypeChecked,
+      // Alternatively, use this for stricter rules
+      tseslint.configs.strictTypeChecked,
+      // Optionally, add this for stylistic rules
+      tseslint.configs.stylisticTypeChecked,
 
-### Requisitos
-- Python 3.13+
-- Librerías: incluidas en requirements.txt
-- Jupyter Notebook o VS Code con la extensión de Jupyter
+      // Other configs...
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
 
----
+```
 
-### 🪜 Pasos de Ejecución
+You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
 
-1. Clonar el repositorio o ubicarte en la carpeta del proyecto:
-   ```bash
-   git clone 
-   ```
+```js
+// eslint.config.js
+import reactX from 'eslint-plugin-react-x'
+import reactDom from 'eslint-plugin-react-dom'
 
-2. Instalar dependencias:
-   ```bash
-   pip install -r requirements.txt
-      ```
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+      // Enable lint rules for React
+      reactX.configs['recommended-typescript'],
+      // Enable lint rules for React DOM
+      reactDom.configs.recommended,
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
 
-3. Abrir el notebook principal:
-   ```bash
-   jupyter notebook main.ipynb
-      ```
-   o directamente desde VS Code con la extensión de Jupyter.
-
----
-
-## 📂 Estructura del Código (sugerida)
-ANÁLISIS Y VISUALIZACIÓN DE LA CALIDAD DEL AIRE/
-│
-├── data/                       # Archivos de datos
-│   └── .csv
-│
-├── graphs/                     # Gráficos generados automáticamente
-│   ├── .png
-│
-├── src/                        # Código fuente de los módulos
-│   ├── .py
-│
-├── main.ipynb                  # Notebook principal del proyecto
-├── requirements.txt            # Dependencias del entorno
-├── .gitignore
-└── README.md
-
-
----
-
-## ✅ Herramientas Implementadas
-- Lenguaje: Python 3.13+
-- Librerías principales: pandas, numpy, matplotlib, seaborn
-- Otras herramientas: Jupyter Notebook / VS Code, Git + GitHub
-
----
-
-## 🌱 Impacto del Proyecto
+```
