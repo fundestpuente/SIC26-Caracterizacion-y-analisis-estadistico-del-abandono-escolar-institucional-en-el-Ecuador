@@ -1,75 +1,132 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# SIC26 — Caracterización y Análisis Estadístico del Abandono Escolar Institucional en el Ecuador
+Análisis estadístico exploratorio y dashboard interactivo sobre el abandono escolar en Ecuador (2009–2024)
 
-Currently, two official plugins are available:
+Curso: Samsung Innovation Campus – Módulo de Python (Ecuador 2026)
+Sección: EC...
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 👥 Integrantes del Grupo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Samuel Villagomez
+- Sebastián Lara
+- Ainhoa Campoverde
+- Anahí rojas
+- María Fernanda Ramírez
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📋 Descripción del Proyecto
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Este proyecto tiene como objetivo caracterizar y analizar estadísticamente el abandono escolar institucional en el Ecuador, utilizando datos históricos del Registro Administrativo del Ministerio de Educación entre 2009 y 2024.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+El análisis se centra en identificar patrones de deserción escolar según variables como región, nivel educativo, sostenimiento, género y año lectivo. Los resultados se presentan en un dashboard interactivo desarrollado en React + TypeScript.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+El proyecto se estructura en dos fases:
 
+1. **Análisis estadístico (Python / Jupyter Notebook):** Exploración, limpieza y visualización de los datos con Pandas, Matplotlib y Seaborn.
+2. **Dashboard interactivo (React):** Presentación visual de los hallazgos para facilitar la exploración de la información de forma dinámica y accesible.
+
+---
+
+## ⚙️ Instrucciones de Instalación y Ejecución
+
+### Requisitos
+
+- Python 3.13+
+- Librerías: incluidas en `requirements.txt`
+- Jupyter Notebook o VS Code con la extensión de Jupyter
+- Node.js 18+ y npm (para el dashboard React)
+
+---
+
+### 🗒️ Pasos de Ejecución
+
+#### Análisis estadístico (Notebook)
+
+1. Clonar el repositorio o ubicarte en la carpeta del proyecto:
+
+```bash
+git clone
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+2. Instalar dependencias:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+pip install -r requirements.txt
+```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+3. Abrir el notebook principal:
+
+```bash
+jupyter notebook public/script/main.ipynb
+```
+
+o directamente desde VS Code con la extensión de Jupyter.
+
+---
+
+#### Dashboard React (Frontend)
+
+1. Instalar dependencias:
+
+```bash
+npm install
+```
+
+2. Iniciar el servidor de desarrollo:
+
+```bash
+npm run dev
+```
+
+La aplicación estará disponible en `http://localhost:5173`.
+
+---
+
+## 📁 Estructura del Código (sugerida)
 
 ```
+SIC26-AbandonoEscolar/
+├── public/
+│   ├── Input/                  # Archivos de datos
+│   │   ├── registro-administrativo-historico_2009-2024-inicio.csv
+│   │   └── registro-administrativo-historico_2009-2024-fin.csv
+│   └── script/
+│       └── main.ipynb          # Notebook principal del proyecto
+├── src/                        # Código fuente del dashboard
+│   ├── App.tsx
+│   └── main.tsx
+├── requirements.txt            # Dependencias del entorno Python
+├── package.json
+├── .gitignore
+└── README.md
+```
+
+---
+
+## ✅ Herramientas Implementadas
+
+- Lenguaje: Python 3.13+
+- Librerías principales: pandas, matplotlib, seaborn
+- Frontend: React 19, TypeScript, Vite
+- Otras herramientas: Jupyter Notebook / VS Code, Git + GitHub
+
+---
+
+## 🌱 Impacto del Proyecto
+
+Este proyecto busca aportar evidencia cuantitativa sobre la problemática del abandono escolar en Ecuador, facilitando la identificación de grupos vulnerables y tendencias históricas que puedan orientar políticas educativas. La combinación de análisis estadístico riguroso con una visualización interactiva accesible permite comunicar los hallazgos a distintos tipos de audiencia.
+
+---
+
+## 🗺️ Próximos Pasos
+
+- [ ] Completar el pipeline de análisis exploratorio en el notebook
+- [ ] Calcular tasas de abandono por provincia, nivel educativo y año
+- [ ] Generar visualizaciones con Seaborn: heatmaps, distribuciones, tendencias temporales
+- [ ] Exportar datos procesados a JSON para consumo desde React
+- [ ] Implementar gráficos interactivos en el dashboard (Recharts / Chart.js)
+- [ ] Integrar filtros dinámicos por año, región y nivel educativo
+- [ ] Documentar hallazgos estadísticos relevantes
