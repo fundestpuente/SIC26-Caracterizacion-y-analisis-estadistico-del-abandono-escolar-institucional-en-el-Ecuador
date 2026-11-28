@@ -1,0 +1,16 @@
+﻿indicador,valor
+celdas_numericas_con_formato_erroneo_inicio,69463
+celdas_numericas_con_formato_erroneo_fin,25313
+chequeo inicio: F+M != Total estudiantes,0
+chequeo inicio: Docentes F+M != Total docentes,0
+chequeo fin: Prom+NoProm+Aband != Total,0
+chequeo fin: Abandono > Total,0
+chequeo inicio: AMIE con longitud != 8,0
+chequeo fin: AMIE con longitud != 8,0
+duplicados_exactos_eliminados_inicio,0
+amie_repetidos_fusionados_inicio,2
+duplicados_exactos_eliminados_fin,0
+amie_repetidos_fusionados_fin,0
+filas_consolidado,283727
+filas_docentes_cero,1694
+filas_zona_especial,581
