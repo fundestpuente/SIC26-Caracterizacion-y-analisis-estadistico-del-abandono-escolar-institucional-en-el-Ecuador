@@ -1,0 +1,38 @@
+{
+  "paleta": {
+    "primario": "#1F3A5F",
+    "secundario": "#3E7CB1",
+    "acento": "#E4572E",
+    "neutro": "#8D99AE",
+    "fondo": "#F7F9FC",
+    "texto": "#22303C"
+  },
+  "sostenimiento": {
+    "Fiscal": "#1F3A5F",
+    "Fiscomisional": "#E4572E",
+    "Municipal": "#2A9D8F",
+    "Particular": "#E9C46A"
+  },
+  "area": {
+    "Urbana": "#3E7CB1",
+    "Rural": "#E4572E"
+  },
+  "cmap_heatmap": "YlOrRd",
+  "tipografia": {
+    "familia": [
+      "Inter",
+      "Segoe UI",
+      "DejaVu Sans"
+    ],
+    "titulo": 15,
+    "subtitulo": 11,
+    "etiquetas": 10,
+    "ticks": 9
+  },
+  "reglas": [
+    "Zonas no delimitadas se excluyen de rankings y heatmaps",
+    "TAI siempre en %, con 1-2 decimales",
+    "Orden de provincias: de mayor a menor TAI global",
+    "Un solo color de acento (naranja) para resaltar lo crítico"
+  ]
+}

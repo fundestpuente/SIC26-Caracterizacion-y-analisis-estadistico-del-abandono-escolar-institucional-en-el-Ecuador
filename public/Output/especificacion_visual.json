@@ -1,0 +1,42 @@
+[
+  {
+    "componente": "ProvinceRanking.tsx",
+    "tipo": "BarChart horizontal",
+    "datos": "agregado_provincia_acumulado.json",
+    "x": "TAI_global",
+    "y": "Provincia",
+    "color": "acento para top 3, secundario resto",
+    "referencia": "01_top_provincias_tai.png"
+  },
+  {
+    "componente": "DropoutHeatmap.tsx",
+    "tipo": "Heatmap (grilla CSS/SVG)",
+    "datos": "agregado_provincia_periodo.json",
+    "x": "periodo",
+    "y": "Provincia",
+    "valor": "TAI_global",
+    "escala": "YlOrRd",
+    "referencia": "02_heatmap_provincia_periodo.png"
+  },
+  {
+    "componente": "TimeSeriesChart.tsx",
+    "tipo": "LineChart",
+    "datos": "agregado_sostenimiento_periodo.json",
+    "x": "periodo",
+    "y": "TAI_global",
+    "series": "Sostenimiento",
+    "referencia": "03_serie_temporal_tai.png"
+  },
+  {
+    "componente": "BoxPlot (dataset_enriquecido)",
+    "tipo": "Caja por sostenimiento / provincia",
+    "datos": "calcular cuartiles de TAI",
+    "referencia": "04_ y 06_ boxplot*.png"
+  },
+  {
+    "componente": "ViolinPlot",
+    "tipo": "Violín urbana vs rural",
+    "datos": "densidad de TAI por area",
+    "referencia": "05_violin_tai_area.png"
+  }
+]
