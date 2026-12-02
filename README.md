@@ -1,9 +1,27 @@
-**Tecnologías implementadas:** Python 3.13+ (Pandas, Matplotlib, Seaborn, Jupyter Notebook) · React 19 · TypeScript · Vite 8 · MUI X Charts (`@mui/x-charts`) · Material UI · Tailwind CSS v4 · Lucide React · GeoJSON
-
 # SIC26 — Caracterización y Análisis Estadístico del Abandono Escolar Institucional en el Ecuador
 Análisis estadístico exploratorio y dashboard interactivo sobre el abandono escolar institucional (TAI) en el Ecuador (2009–2024).
 
 Curso: Samsung Innovation Campus – Módulo de Python (Ecuador 2026)
+Sección: EC-B
+
+---
+
+## 🛠️ Tecnologías Utilizadas
+
+### Análisis Estadístico y Ciencia de Datos
+![Python](https://img.shields.io/badge/Python_3.13+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib & Seaborn](https://img.shields.io/badge/Matplotlib_%26_Seaborn-11557C?style=for-the-badge&logo=python&logoColor=white)
+
+### Frontend y Visualización Interactiva
+![React](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Material UI & X Charts](https://img.shields.io/badge/Material_UI_%26_X_Charts-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Lucide React](https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge&logo=lucide&logoColor=white)
+![GeoJSON](https://img.shields.io/badge/GeoJSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 ---
 
@@ -113,14 +131,3 @@ SIC26-Caracterizacion-y-analisis-estadistico-del-abandono-escolar-institucional-
 
 Este proyecto aporta evidencia cuantitativa sobre el abandono escolar institucional en el Ecuador, facilitando la identificación de provincias vulnerables, asimetrías territoriales y tendencias históricas que puedan orientar políticas educativas basadas en datos.
 
----
-
-## 🗺️ Estado y Próximos Pasos
-
-- [x] Completar el pipeline de limpieza, calidad y análisis exploratorio en `public/script/main.ipynb`
-- [x] Calcular indicadores TAI y RAD por provincia, cantón, área, sostenimiento y período
-- [x] Generar visualizaciones estadísticas estáticas (`public/Output/graficos/`) y guía de estilos
-- [x] Exportar archivos `.json` independientes para el dashboard (`public/data/`)
-- [x] Implementar el dashboard interactivo en React + TypeScript + MUI X Charts + Tailwind CSS (KPIs, vistas B1/B2 y mapa coroplético de Ecuador)
-- [ ] Integrar filtros dinámicos adicionales por período, área (urbana/rural) y sostenimiento
-- [ ] Documentar hallazgos estadísticos finales y conclusiones de política educativa
