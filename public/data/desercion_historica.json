@@ -1,0 +1,92 @@
+[
+  {
+    "periodo": "2013-2014",
+    "etiqueta": "13-14",
+    "tasa": 3.9,
+    "estudiantes_inicio": 4333216,
+    "estudiantes_fin": 4204906,
+    "abandono": 163845,
+    "instituciones": 21353
+  },
+  {
+    "periodo": "2014-2015",
+    "etiqueta": "14-15",
+    "tasa": 3.03,
+    "estudiantes_inicio": 4329109,
+    "estudiantes_fin": 4248692,
+    "abandono": 128714,
+    "instituciones": 18093
+  },
+  {
+    "periodo": "2015-2016",
+    "etiqueta": "15-16",
+    "tasa": 2.77,
+    "estudiantes_inicio": 4493103,
+    "estudiantes_fin": 4357049,
+    "abandono": 120739,
+    "instituciones": 16978
+  },
+  {
+    "periodo": "2016-2017",
+    "etiqueta": "16-17",
+    "tasa": 2.81,
+    "estudiantes_inicio": 4481428,
+    "estudiantes_fin": 4371757,
+    "abandono": 122873,
+    "instituciones": 16283
+  },
+  {
+    "periodo": "2017-2018",
+    "etiqueta": "17-18",
+    "tasa": 2.3,
+    "estudiantes_inicio": 4449928,
+    "estudiantes_fin": 4353634,
+    "abandono": 100007,
+    "instituciones": 16172
+  },
+  {
+    "periodo": "2018-2019",
+    "etiqueta": "18-19",
+    "tasa": 2.07,
+    "estudiantes_inicio": 4435137,
+    "estudiantes_fin": 4383098,
+    "abandono": 90640,
+    "instituciones": 16092
+  },
+  {
+    "periodo": "2019-2020",
+    "etiqueta": "19-20",
+    "tasa": 1.73,
+    "estudiantes_inicio": 4384283,
+    "estudiantes_fin": 4343060,
+    "abandono": 75276,
+    "instituciones": 16082
+  },
+  {
+    "periodo": "2020-2021",
+    "etiqueta": "20-21",
+    "tasa": 1.77,
+    "estudiantes_inicio": 4300580,
+    "estudiantes_fin": 4263176,
+    "abandono": 75535,
+    "instituciones": 16033
+  },
+  {
+    "periodo": "2021-2022",
+    "etiqueta": "21-22",
+    "tasa": 2.11,
+    "estudiantes_inicio": 4300121,
+    "estudiantes_fin": 4265404,
+    "abandono": 90012,
+    "instituciones": 15958
+  },
+  {
+    "periodo": "2022-2023",
+    "etiqueta": "22-23",
+    "tasa": 1.88,
+    "estudiantes_inicio": 4316496,
+    "estudiantes_fin": 4187377,
+    "abandono": 78601,
+    "instituciones": 15942
+  }
+]
