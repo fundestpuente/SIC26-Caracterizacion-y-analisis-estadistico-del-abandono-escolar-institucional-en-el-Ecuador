@@ -1,0 +1,26 @@
+[
+  {
+    "id": "total_estudiantes",
+    "titulo": "Total de estudiantes",
+    "valor": "4.187.377",
+    "valorNumerico": 4187377,
+    "subtitulo": "Matrícula registrada · Periodo 2022-2023",
+    "icono": "users"
+  },
+  {
+    "id": "tasa_desercion",
+    "titulo": "Tasa promedio de deserción",
+    "valor": "3,03 %",
+    "valorNumerico": 3.03,
+    "subtitulo": "TAI global acumulada (2009-2024)",
+    "icono": "trending-down"
+  },
+  {
+    "id": "provincias_monitoreadas",
+    "titulo": "Provincias monitoreadas",
+    "valor": "24",
+    "valorNumerico": 24,
+    "subtitulo": "Cobertura territorial nacional",
+    "icono": "map-pin"
+  }
+]
